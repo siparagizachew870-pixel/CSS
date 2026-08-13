@@ -1,0 +1,70 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+.container{
+    margin: 80px;
+    margin-top: 0.5%;
+}
+
+header {
+    background: #e8e4f8;
+    padding: 25px;
+  
+}
+
+nav a {
+    margin: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+.welcome {
+    background: #edf9e9;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+.welcome img {
+    width: 350px;
+}
+button {
+    background: green;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+}
+
+.services {
+    padding: 30px;
+    text-align: center;
+    margin: 80px 80px 50px 80px;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    background:rgb(161, 218, 240);
+    padding: 30px;
+    flex: 1;
+    width: 200px;
+    height: 100px;
+}
+
+.about {
+    padding: 40px;
+    margin: 30px 80px 80px 80px;
+}
+
+
+footer{
+    background: #ebe4f8;
+    text-align: center;
+    padding: 20px;
+    margin: 80px 80px 0px 80px;
+}
